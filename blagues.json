@@ -1,0 +1,314 @@
+[
+ {
+  "id": "b-001",
+  "titre": "Que dit un escargot sur le dos d’une tortue ?",
+  "texte": [
+   "Youhouuu, ça décoiffe !"
+  ],
+  "court": "Youhou !",
+  "dessin": [
+   "1f422",
+   "1f40c"
+  ],
+  "surprise": "1f4a8"
+ },
+ {
+  "id": "b-002",
+  "titre": "Quel est le comble pour un jardinier ?",
+  "texte": [
+   "Raconter des salades."
+  ],
+  "court": "Salades",
+  "dessin": [
+   "1f33b",
+   "1fab4"
+  ],
+  "surprise": "1f957"
+ },
+ {
+  "id": "b-003",
+  "titre": "Que fait un crocodile quand il rencontre une belle inconnue ?",
+  "texte": [
+   "Il Lacoste."
+  ],
+  "court": "Croco",
+  "dessin": [
+   "1f40a",
+   "1f339"
+  ],
+  "surprise": "1f455"
+ },
+ {
+  "id": "b-004",
+  "titre": "Quel fruit les poissons détestent-ils ?",
+  "texte": [
+   "La pêche."
+  ],
+  "court": "À la pêche",
+  "dessin": [
+   "1f420",
+   "1f41f"
+  ],
+  "surprise": "1f351"
+ },
+ {
+  "id": "b-005",
+  "titre": "Pourquoi les squelettes ne se battent-ils jamais ?",
+  "texte": [
+   "Ils n’ont pas les tripes."
+  ],
+  "court": "Tout maigre",
+  "dessin": [
+   "1f480",
+   "1f94a"
+  ],
+  "surprise": "1f9b4"
+ },
+ {
+  "id": "b-006",
+  "titre": "Que dit une imprimante tombée à l’eau ?",
+  "texte": [
+   "« J’ai papier ! »"
+  ],
+  "court": "J’ai papier",
+  "dessin": [
+   "1f5a8-fe0f",
+   "1f30a"
+  ],
+  "surprise": "1f4c4"
+ },
+ {
+  "id": "b-007",
+  "titre": "Pourquoi le hibou est-il l’animal le plus heureux ?",
+  "texte": [
+   "Parce que sa femme est chouette."
+  ],
+  "court": "Chouette !",
+  "dessin": [
+   "1f989",
+   "1f319"
+  ],
+  "surprise": "1f495"
+ },
+ {
+  "id": "b-008",
+  "titre": "Que dit un zéro à un huit ?",
+  "texte": [
+   "« Sympa, ta ceinture ! »"
+  ],
+  "court": "Zéro pointé",
+  "dessin": [
+   "1f522",
+   "1f3b1"
+  ],
+  "surprise": "1f456"
+ },
+ {
+  "id": "b-009",
+  "titre": "Pourquoi l’ordinateur est-il allé chez le médecin ?",
+  "texte": [
+   "Il avait attrapé un virus."
+  ],
+  "court": "Atchoum !",
+  "dessin": [
+   "1f4bb",
+   "1fa7a"
+  ],
+  "surprise": "1f9a0"
+ },
+ {
+  "id": "b-010",
+  "titre": "Quel est le sport préféré des insectes ?",
+  "texte": [
+   "Le cricket."
+  ],
+  "court": "Cri-cri",
+  "dessin": [
+   "1f41e",
+   "1f41c"
+  ],
+  "surprise": "1f997"
+ },
+ {
+  "id": "b-011",
+  "titre": "Que dit un citron qui braque une banque ?",
+  "texte": [
+   "« Plus un zeste ! »"
+  ],
+  "court": "Haut les mains",
+  "dessin": [
+   "1f34b",
+   "1f3e6"
+  ],
+  "surprise": "1f4b0"
+ },
+ {
+  "id": "b-012",
+  "titre": "Comment fait-on aboyer un chat ?",
+  "texte": [
+   "On lui donne une tasse de lait, et il la boit."
+  ],
+  "court": "Miaou ?",
+  "dessin": [
+   "1f431",
+   "1f95b"
+  ],
+  "surprise": "1f436"
+ },
+ {
+  "id": "b-013",
+  "titre": "Que donne une vache qui ferme les yeux ?",
+  "texte": [
+   "Du lait concentré."
+  ],
+  "court": "Meuh !",
+  "dessin": [
+   "1f404",
+   "1f4a4"
+  ],
+  "surprise": "1f95b"
+ },
+ {
+  "id": "b-014",
+  "titre": "Quel est le comble pour un avion ?",
+  "texte": [
+   "Avoir un antivol."
+  ],
+  "court": "Décollage",
+  "dessin": [
+   "1f6eb",
+   "2601-fe0f"
+  ],
+  "surprise": "1f512"
+ },
+ {
+  "id": "b-015",
+  "titre": "Pourquoi le livre de maths est-il triste ?",
+  "texte": [
+   "Il a trop de problèmes."
+  ],
+  "court": "Snif",
+  "dessin": [
+   "1f4d5",
+   "1f4d0"
+  ],
+  "surprise": "1f622"
+ },
+ {
+  "id": "b-016",
+  "titre": "Comment appelle-t-on un boomerang qui ne revient pas ?",
+  "texte": [
+   "Un bâton."
+  ],
+  "court": "Reviens !",
+  "dessin": [
+   "1fa83",
+   "1f333"
+  ],
+  "surprise": "1fab5"
+ },
+ {
+  "id": "b-017",
+  "titre": "Quel est le comble pour un boulanger ?",
+  "texte": [
+   "Être dans le pétrin."
+  ],
+  "court": "Tout chaud",
+  "dessin": [
+   "1f950",
+   "1f956"
+  ],
+  "surprise": "1f35e"
+ },
+ {
+  "id": "b-018",
+  "titre": "Qu’est-ce qui est jaune et qui attend ?",
+  "texte": [
+   "Jonathan."
+  ],
+  "court": "Jaune",
+  "dessin": [
+   "1f7e1",
+   "23f3"
+  ],
+  "surprise": "1f937"
+ },
+ {
+  "id": "b-019",
+  "titre": "Qu’est-ce qui est vert, qui monte et qui descend ?",
+  "texte": [
+   "Un petit pois dans un ascenseur."
+  ],
+  "court": "Tout vert",
+  "dessin": [
+   "1f7e2",
+   "1f6d7"
+  ],
+  "surprise": "1fadb"
+ },
+ {
+  "id": "b-020",
+  "titre": "Quel est le comble pour un géographe ?",
+  "texte": [
+   "Perdre le nord."
+  ],
+  "court": "Perdu !",
+  "dessin": [
+   "1f5fa-fe0f",
+   "1f30d"
+  ],
+  "surprise": "1f9ed"
+ },
+ {
+  "id": "b-021",
+  "titre": "Que dit un mur à un autre mur ?",
+  "texte": [
+   "« On se retrouve au coin ! »"
+  ],
+  "court": "Au coin",
+  "dessin": [
+   "1f9f1",
+   "1f9f1"
+  ],
+  "surprise": "1f4ac"
+ },
+ {
+  "id": "b-022",
+  "titre": "Pourquoi les abeilles fredonnent-elles ?",
+  "texte": [
+   "Parce qu’elles ont oublié les paroles."
+  ],
+  "court": "Bzzz",
+  "dessin": [
+   "1f41d",
+   "1f338"
+  ],
+  "surprise": "1f3b5"
+ },
+ {
+  "id": "b-023",
+  "titre": "Quel est le comble pour un coiffeur ?",
+  "texte": [
+   "Couper les cheveux en quatre."
+  ],
+  "court": "Coupez !",
+  "dessin": [
+   "1f488",
+   "2702-fe0f"
+  ],
+  "surprise": "1f487"
+ },
+ {
+  "id": "b-024",
+  "titre": "Que fait un geek quand il a peur ?",
+  "texte": [
+   "Il URL."
+  ],
+  "court": "Bouh !",
+  "dessin": [
+   "1f913",
+   "1f47b"
+  ],
+  "surprise": "1f310"
+ }
+]
